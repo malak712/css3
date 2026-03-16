@@ -1,0 +1,223 @@
+ body{
+   margin: 0;
+   padding: 0;
+}
+.main{
+    background-image: url("drew-coffman-1872.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    margin: 0 ;
+}
+.nav{
+    display:flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    right: 10px;
+}
+.logo{
+    display: flex;
+    justify-content: left;
+    position: fixed;
+    top:0;
+    height: 60px;
+}
+.menue{
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+}
+.menue a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.menue a:hover{
+    color: bisque;
+}
+.home{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 17px;
+    text-align: center;
+    color: aliceblue;
+}
+.home h1{
+    font-size: 70px;
+    font-style: bold;
+    font-family: "Alegreya";
+    font-weight: 300;
+    margin: 0%;
+}   
+.home p{
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 300;
+    margin: 0%;
+    width: 650px;
+}
+.button{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 20px;
+    background: #8e7754;
+    height: 20px;
+    color: white;
+    border:none;
+    border-radius: 0.2ch;
+    transition: 0.4s;
+    padding:15px,27px;
+}
+.button:hover{
+    transform: scale(1.5);
+}
+.into .one{
+    width: 600px;
+    height: 500px;
+
+}
+.who{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.who h1{
+    text-align: left;
+    font-size: 40px;
+    font-weight: 300;
+    margin: 0%;
+    padding-bottom: 30px;
+
+}
+.who p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 300;
+    margin: 0%;
+    width: 500px;
+    color: rgb(113, 109, 106);
+}
+.our {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 100px;
+}
+.our .one{
+    width: 600px;
+    height: 500px;
+
+}
+.who{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.who h1{
+    text-align: left;
+    font-size: 40px;
+    font-weight: 300;
+    margin: 0%;
+    padding-bottom: 30px;
+
+}
+.who p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 300;
+    margin: 0%;
+    width: 500px;
+    color: rgb(142, 140, 138);
+}
+ul{
+list-style: none;
+padding: 0;
+color: rgb(113, 109, 106);
+font-size: 20px;
+}
+li{
+display: flex;
+align-items: Left;
+gap: 20px;
+margin-bottom: 15px;
+}
+
+li img{
+width: 25px;
+height: 25px;
+}
+.location{
+    background-color: rgba(178, 177, 177, 0.12);
+}
+.location .over {
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    gap: 30px;
+    padding: 100px;
+}
+.location .where{
+    width: 500px;
+}
+.location .where h1{
+    font-size: 40px;
+    font-weight: 300;
+    margin: 0%;
+    padding-bottom: 30px;
+}
+.location .where p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: 300;
+    margin: 0%;
+    width: 500px;
+    color: rgb(113, 109, 106);
+}
+.location img{
+    width: 400px;
+    height: 300px;
+}
+.options{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction: row;
+    text-align: center;
+    gap: 10px;
+    padding: 70px;
+}
+.baking{
+    text-align: center;
+}
+.options p {
+   font-size: 17px;
+    color: rgb(137, 132, 132);
+    font-family:"Alegreya";
+    font-weight: 300;
+}
+.options h2{
+    font-size: 18px;
+    font-family: "Alegreya";
+    font-weight: 200;  }
+.options img{
+    width: 400px;
+    height: 340px;
+    padding: 30px;
+    padding-bottom: 20px;
+}   
